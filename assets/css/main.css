@@ -1,0 +1,6 @@
+body { font-family: sans-serif; margin: 0; padding: 0; }
+header, footer { padding: 20px; background: #f4f4f4; }
+.container { max-width: 1100px; margin: 0 auto; padding: 20px; }
+
+.portfolio-grid{display:flex;gap:20px;flex-wrap:wrap}
+.portfolio-card{width:30%}
